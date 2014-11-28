@@ -4,7 +4,7 @@
 
 **Description**: _Test the platform of the client._
 Use jquery.browser as [http://api.jquery.com/jQuery.browser/](http://api.jquery.com/jQuery.browser/).
-###### [Demos](https://cdn.rawgit.com/GrayYoung/jQuery.Utilities/blob/master/demos/browser.html)
+###### [Demos](https://cdn.rawgit.com/GrayYoung/jQuery.Utilities/master/demos/browser.html)
 #### Extra you can test:
 ##### Devices
 1. jQuery.mobile
