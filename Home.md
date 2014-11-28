@@ -1,8 +1,10 @@
+### [Demos](http://htmlpreview.github.io/?https://github.com/GrayYoung/jQuery.Utilities/blob/master/demos/index.html)
+
 ### <a name="jquerybrowser">jQuery.Browser</a>
 
 **Description**: _Test the platform of the client._
 Use jquery.browser as [http://api.jquery.com/jQuery.browser/](http://api.jquery.com/jQuery.browser/).
-
+###### [Demos](http://htmlpreview.github.io/?https://github.com/GrayYoung/jQuery.Utilities/blob/master/demos/browser.html)
 #### Extra you can test:
 ##### Devices
 1. jQuery.mobile
@@ -17,7 +19,7 @@ Use jquery.browser as [http://api.jquery.com/jQuery.browser/](http://api.jquery.
 ### <a name="jqueryclearform">jQuery.ClearForm</a>
 
 **Description**: _Clear the values of input elements except button elements, change the values into "" or remove checked or selected._
-
+###### [Demos](http://htmlpreview.github.io/?https://github.com/GrayYoung/jQuery.Utilities/blob/master/demos/clear-form.html)
 #### Options
 
 ##### defaultSelectedIndex
