@@ -1,4 +1,4 @@
-### [Demos](https://cdn.rawgit.com/GrayYoung/jQuery.Utilities/blob/master/demos/index.html)
+### [Demos](https://cdn.rawgit.com/GrayYoung/jQuery.Utilities/master/demos/index.html)
 
 ### <a name="jquerybrowser">jQuery.Browser</a>
 
@@ -19,7 +19,7 @@ Use jquery.browser as [http://api.jquery.com/jQuery.browser/](http://api.jquery.
 ### <a name="jqueryclearform">jQuery.ClearForm</a>
 
 **Description**: _Clear the values of input elements except button elements, change the values into "" or remove checked or selected._
-###### [Demos](https://cdn.rawgit.com/GrayYoung/jQuery.Utilities/blob/master/demos/clear-form.html)
+###### [Demos](https://cdn.rawgit.com/GrayYoung/jQuery.Utilities/master/demos/clear-form.html)
 #### Options
 
 ##### defaultSelectedIndex
