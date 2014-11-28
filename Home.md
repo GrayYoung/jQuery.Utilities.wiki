@@ -1,4 +1,4 @@
-### jQuery.Browser
+### [[jQuery.Browser|name="jquerybrowser"]]
 
 Use jquery.browser as [http://api.jquery.com/jQuery.browser/](http://api.jquery.com/jQuery.browser/).
 
