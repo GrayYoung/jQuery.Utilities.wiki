@@ -1,4 +1,4 @@
-### [Demos](https://cdn.rawgit.com/GrayYoung/jQuery.Utilities/master/demos/index.html)
+### [Demos](http://grayyoung.github.io/jQuery.Utilities/demos/index.html)
 
 ### <a name="jquerybrowser">jQuery.Browser</a>
 
